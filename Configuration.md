@@ -1,6 +1,5 @@
 Leosac provides xml configuration files for both **core** and **hardware** settings. These two files are needed by Leosac at start up (see `-g` and `-f` flags) and must be valid, otherwise the program will refuse to launch.
 
-<a name='Core-Configuration-Overview'/>
 ## Core configuration overview
 
 The core configuration file contains modules and network settings. All settings must be contained inside the `<core>` node, otherwise they will be ignored.
@@ -95,7 +94,6 @@ Leosac Network configuration is accessible via the `<network>` node. Basic infor
 </network>
 ```
 
-<a name='Hardware-Configuration-Overview'/>
 ## Hardware configuration overview
 
 The hardware configuration file contains information about all used devices. All settings must be contained inside the `<hardware>` node, otherwise they will be ignored.
