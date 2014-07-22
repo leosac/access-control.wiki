@@ -64,6 +64,7 @@ Since Leosac is based on a multi-module architecture, it has to know where and w
 <plugindir>/usr/local/bin/leosac/custom</plugindir>
 ```
 * `<module>` holds the configuration of each module. each one **must** set the `file` attribute and contain **at least** a unique `<alias>` (user-chosen name to reference it) and an empty `<properties>` node.
+
 ```xml
 <module file="libjournal.so">
     <alias>log</alias>
@@ -74,6 +75,25 @@ Since Leosac is based on a multi-module architecture, it has to know where and w
 Each module can store its settings in the `<properties>` node, so it may be left unused. For more details, see the configuration layout for each individual module.
 
 ### Network
+
+Leosac Network configuration is accessible via the `<network>` node. Basic information can be changed here but you can also disable it completely by setting the attribute `enabled` to `false`.
+* `<interface>`: Unix name of the network interface (typically `eth0`)
+* `<dhcp>`: toggle DHCP
+* `<netmask>`: sets net mask 
+* `<ip>`: sets a custom IP
+* `<default_ip>`: this IP is used when the default configuration is forced
+
+**Note**: CIDR notation is not supported.
+
+```xml
+<network enabled="true">
+    <interface>eth0</interface>
+    <dhcp>true</dhcp>
+    <netmask>255.255.255.0</netmask>
+    <ip>192.168.0.42</ip>
+    <default_ip>192.168.0.10</default_ip>
+</network>
+```
 
 ## Hardware configuration overview
 
