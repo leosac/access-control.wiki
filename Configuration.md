@@ -65,6 +65,7 @@ Since Leosac is based on a multi-module architecture, it has to know where and w
 ```
 * `<module>` holds the configuration of each module. each one **must** set the `file` attribute and contain **at least** a unique `<alias>` (user-chosen name to reference it) and an empty `<properties>` node.
 
+**Note**: the `file` attribute **must not** contain the path, the file has to be found in one of `<plugindir>` nodes.
 ```xml
 <module file="libjournal.so">
     <alias>log</alias>
@@ -72,7 +73,7 @@ Since Leosac is based on a multi-module architecture, it has to know where and w
 </module>
 ```
 
-Each module can store its settings in the `<properties>` node, so it may be left unused. For more details, see the configuration layout for each individual module.
+Each module is free to store its settings in the `<properties>` node, so it may be left unused. For more details, see the configuration layout for each individual module.
 
 ### Network
 
