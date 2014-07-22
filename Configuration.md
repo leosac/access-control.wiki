@@ -1,6 +1,10 @@
+## Overview
+
 Leosac provides xml configuration files for both **core** and **hardware** settings. These two files are needed by Leosac at start up (see `-g` and `-f` flags) and must be valid, otherwise the program will refuse to launch.
 
-## Core configuration overview
+The core configuration will mainly configure modules, how they interact between each other and what devices they should use (that can be a button or a card reader), whereas the hardware configuration file specify details on how each individual device must be configured.
+
+## Core configuration basics
 
 The core configuration file contains modules and network settings. All settings must be contained inside the `<core>` node, otherwise they will be ignored.
 
@@ -94,9 +98,9 @@ Leosac Network configuration is accessible via the `<network>` node. Basic infor
 </network>
 ```
 
-## Hardware configuration overview
+## Hardware configuration basics
 
-The hardware configuration file contains information about all used devices. All settings must be contained inside the `<hardware>` node, otherwise they will be ignored.
+The hardware configuration file contains information about all used devices and sets all the necessary flags so Leosac can start up properly. All settings must be contained inside the `<hardware>` node, otherwise they will be ignored.
 
 ### Example
 ```xml
@@ -141,3 +145,18 @@ The hardware configuration file contains information about all used devices. All
     </devices>
 </hardware>
 ```
+
+### Device configuration
+
+All devices have their own `<device>` node, inside the `<devices>` parent node. Attributes `type` and `name` are mandatory.
+* `type`: alias of the device type, see the [complete list](#Devices).
+* `name`: unique and user-defined name for the device, so it can be referenced in the core configuration (ex: tell a module that it uses a certain reader)
+
+All devices may implement their own properties, which are set inside `<device>`. For example:
+```xml
+<device type="button" name="sensor">
+    <gpio pin="7" direction="in" interruptmode="rising"/>
+</device>
+```
+This device is named `sensor`, of type `button`, and defines the `<gpio>` property inside, basically to tell the system which pin it uses and how.
+
