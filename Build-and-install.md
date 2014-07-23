@@ -1,6 +1,6 @@
 ## Install
 
-Pre-compiled packages are not available for now. You will have to follow instructions from the [Build from source](Build-and-install#Build-from-source) section first.
+Pre-compiled packages are not available for now. You will have to follow instructions from the [Build from source](Build-and-install#build-from-source) section first.
 You can change the install path specified in `-DCMAKE_INSTALL_PREFIX=/usr/local`, and then execute:
 ```shell
 make install
