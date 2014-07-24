@@ -7,35 +7,15 @@ What you will need:
 
 ## 1. Install Leosac
 
-See [this page](https://github.com/islog/leosac/wiki/Build-and-install)
+First, make sure you installed all the dependencies:
+```shell
+sudo apt-get install cmake libtclap-dev libboost-dev
+```
+Then you can follow instructions on [this page](https://github.com/islog/leosac/wiki/Build-and-install)
 
 ## 2. Configuration
 
 The provided configuration in `installdir/share/leosac/cfg/basic/` should be sufficient for this basic setup, but feel free to tinker with these files.
-
-```shell
-installdir
-|-- bin
-|   `-- leosac
-|       |-- leosac
-|       |-- libauthtest.so
-|       |-- libdoor.so
-|       |-- libjournal.so
-|       |-- libledmonitor.so
-|       |-- librpleth.so
-|       `-- libwiegand.so
-`-- share
-    `-- leosac
-        `-- cfg
-            |-- auth.conf
-            |-- default.xml
-            |-- defaultDebug.xml
-            |-- doorA.conf
-            |-- doorB.conf
-            |-- hardwareCubie2.xml
-            |-- hardwareDebug.xml
-            `-- hardwarePi.xml
-```
 
 ## 3. Hardware setup
 
