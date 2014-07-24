@@ -1,15 +1,3 @@
-## Install
-
-Pre-compiled packages are not available for now. You will have to follow instructions from the [Build from source](Build-and-install#build-from-source) section first.
-
-You can change the install path specified in `-DCMAKE_INSTALL_PREFIX=/usr/local`, and then execute:
-```shell
-make install
-```
-If you have insufficient rights on the install directory, try installing as root:
-```shell
-sudo make install
-```
 ## Build from source
 
 You will need a working Linux environment and the following packages:
@@ -54,3 +42,16 @@ CMake will add [GNU Gprof](http://en.wikipedia.org/wiki/Gprof) compilation/linki
 * `LEOSAC_BUILD_MODULES`
 
 Unset this flag if you don't want CMake to build Leosac modules.
+
+## Install
+
+Pre-compiled packages are not available for now. You will have to follow instructions from the [Build from source](Build-and-install#build-from-source) section first.
+
+You can change the install path specified in `-DCMAKE_INSTALL_PREFIX=/usr/local`, and then execute:
+```shell
+make install
+```
+If you have insufficient rights on the install directory, try installing as root:
+```shell
+sudo make install
+```
