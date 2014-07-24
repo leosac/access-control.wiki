@@ -5,13 +5,15 @@ What you will need:
 * [R10](http://www.hidglobal.com/products/readers/iclass/r10) RFID card reader
 * A breadboard with a few cables
 
+This introduction will not explain how to install Raspbian on your RaspberryPi, but plenty of tutorials are available on the web for that.
+
 ## 1. Install Leosac
 
-First, make sure you installed all the dependencies:
+First, make sure you have installed all the dependencies:
 ```shell
 sudo apt-get install cmake libtclap-dev libboost-dev
 ```
-Then you can follow instructions on [this page](https://github.com/islog/leosac/wiki/Build-and-install)
+Then you can follow instructions on [this page](https://github.com/islog/leosac/wiki/Build-and-install) for a standard install.
 
 ## 2. Configuration
 
@@ -19,7 +21,7 @@ The provided configuration in `installdir/share/leosac/cfg/basic/` should be suf
 
 ## 3. Hardware setup
 
-//TODO
+// TODO
 
 ## 4. Start Leosac
 
