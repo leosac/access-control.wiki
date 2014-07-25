@@ -21,6 +21,8 @@ The provided configuration in `installdir/share/leosac/cfg/basic/` should be suf
 
 ## 3. Hardware setup
 
+![RaspberryPi pinout](https://github.com/islog/leosac/wiki/image/raspberry-pi-rev2-gpio-pinout.jpg)
+
 // TODO
 
 ## 4. Start Leosac
