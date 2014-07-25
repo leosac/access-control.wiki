@@ -4,7 +4,7 @@ To ease the configuration of the hardware setup of Leosac, it uses what we call 
 
 ## GPIO
 
-While Leosac provides an easy configuration process for devices in the _software_, it relies on heavy use of [GPIO](http://en.wikipedia.org/wiki/General-purpose_input/output)s on the _hardware_ side. GPIOs are easy to set up, and the majority of embedded Linux boards are equipped with it. A lot of built-in devices are connected that way in Leosac, so you'll need to be familiar with it to properly configure them.
+While Leosac provides an easy configuration process for devices in the _software_, it relies on heavy use of [GPIO](http://en.wikipedia.org/wiki/General-purpose_input/output)s on the _hardware_ side. GPIOs are easy to set up, and the majority of embedded Linux boards are equipped with it. A lot of built-in devices are connected that way in Leosac, so you'll need to be familiar with it to properly [configure them](https://github.com/islog/leosac/wiki/GPIO)
 
 Leosac provides several basic devices to play with. Here's a list with the alias used in the configuration file.
 
