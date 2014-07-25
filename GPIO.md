@@ -17,8 +17,7 @@ Leosac provides support for them through sysfs in Linux, and are entirely config
 
 ### Pin number
 
-The `pin` attribute corresponds to the GPIO number. // TODO
-
+The `pin` attribute corresponds to the GPIO number.
 
 ### Direction
 
@@ -56,11 +55,37 @@ When a GPIO is set as input, it can sometimes be used to generate interrupts. In
 
 This property is called `interruptmode` in Leosac:
 
-| Value | Interrupt caught |
+| Value | Interrupt fired |
 |----|----|
 | `none` | Never |
 | `rising` | On rising edge |
 | `falling` | On falling edge |
 | `both` | On both rising/falling edge |
 
-**Note:** this feature is not available on all GPIO, only when they internally wired as an IRQ source on the processor.
+**Note:** this feature is not available on all GPIO, only when they internally wired on the IRQ line of the processor.
+
+#### Example
+```xml
+<device type="wiegandreader" name="r10reader">
+    <higpio pin="15" direction="in" interruptmode="falling"/>
+    <logpio pin="14" direction="in" interruptmode="falling"/>
+</device>
+```
+
+### GPIO Alias
+
+GPIO aliases are used when the gpio pin number is not sufficient to determine the real sysfs gpio name for your platform.
+
+Generally, if `X` is the gpio number, `gpioX` will be the sysfs name of the GPIO. On some platform, that's not the case, so you have to manually provide an alias.
+
+This is done by adding `<gpioalias>` nodes in the hardware configuration, under the `<platform>` section. 
+
+#### Example
+```xml
+<platform name="CubieBoard2">
+    <gpioalias id="1">gpio1_pd0</gpioalias>
+    <gpioalias id="2">gpio2_pd1</gpioalias>
+    <gpioalias id="3">gpio3_ph14</gpioalias>
+    <gpioalias id="4">gpio4_ph15</gpioalias>
+</platform>
+```
