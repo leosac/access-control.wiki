@@ -1,14 +1,14 @@
-## Overview
+# Overview
 
 Leosac provides xml configuration files for both **core** and **hardware** settings. These two files are needed by Leosac at start up (see `-g` and `-f` flags) and must be valid, otherwise the program will refuse to launch.
 
 The core configuration will mainly configure modules, how they interact between each other and what devices they should use (that can be a button or a card reader), whereas the hardware configuration file specify details on how each individual device must be configured.
 
-## Core configuration basics
+# Core configuration basics
 
 The core configuration file contains modules and network settings. All settings must be contained inside the `<core>` node, otherwise they will be ignored.
 
-### Example
+## Example
 ```xml
 <?xml version="1.0"?>
 <core>
@@ -56,7 +56,7 @@ The core configuration file contains modules and network settings. All settings 
 </core>
 ```
 
-### Modules
+## Modules
 
 Since Leosac is based on a multi-module architecture, it has to know where and what modules to load at start up.
 
@@ -77,7 +77,7 @@ Since Leosac is based on a multi-module architecture, it has to know where and w
 
 Each module is free to store its settings in the `<properties>` node, so it may be left unused. For more details, see the configuration layout for each individual module.
 
-### Network
+## Network
 
 Leosac Network configuration is accessible via the `<network>` node. Basic information can be changed here but you can also disable it completely by setting the attribute `enabled` to `false`.
 * `<interface>`: Unix name of the network interface (typically `eth0`)
@@ -98,7 +98,7 @@ Leosac Network configuration is accessible via the `<network>` node. Basic infor
 </network>
 ```
 
-## Hardware configuration basics
+# Hardware configuration basics
 
 The hardware configuration file contains information about all used devices and sets all the necessary flags so Leosac can start up properly. All settings must be contained inside the `<hardware>` node, otherwise they will be ignored.
 
@@ -146,7 +146,7 @@ The hardware configuration file contains information about all used devices and 
 </hardware>
 ```
 
-### Device configuration
+## Device configuration
 
 All devices have their own `<device>` node, inside the `<devices>` parent node. Attributes `type` and `name` are mandatory.
 * `type`: alias of the device type, see the [complete list](#Devices).
@@ -160,3 +160,11 @@ All devices may implement their own properties, which are set inside `<device>`.
 ```
 This device is named `sensor`, of type `button`, and defines the `<gpio>` property inside, basically to tell the system which pin it uses and how.
 
+## Platform configuration
+
+This section contains information about the device Leosac is running on. For now it is only used for [GPIO aliases](https://github.com/islog/leosac/wiki/GPIO#gpio-alias).
+
+The `name` attribute is mandatory, but unused for now. Setting it to your platform's name is a good choice for now:
+```xml
+<platform name="RaspberryPi rev2"/>
+```
