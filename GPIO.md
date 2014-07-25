@@ -1,4 +1,4 @@
-GPIOs can be found in many device, and they can be used to connect a wide panel of hardware, ranging from LEDs, buttons to more advanced devices like card readers. They can be used to read a signal, drive a servomotor, control relays and many other things.
+GPIOs can be found in many device, and they can be used to connect a wide panel of hardware, ranging from LEDs, buttons to more advanced devices like card readers. They can be used to read a signal, drive a servomotor, control relays among many other things.
 
 Leosac provides support for them through sysfs in Linux, and are entirely configurable. Sysfs is a virtual file system used to access hardware devices in user-space, but we will only cover gpios for now.
 
