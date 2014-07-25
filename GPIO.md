@@ -17,7 +17,7 @@ Leosac provides support for them through sysfs in Linux, and are entirely config
 
 ## Pin number
 
-The `pin` attribute corresponds to the GPIO number.
+The `pin` attribute corresponds to the GPIO number. Get your hands on a pin-out diagram for the device your are using, then you'll know which pin is where.
 
 ## Direction
 
@@ -51,7 +51,7 @@ The default value is `false`.
 
 ## Interrupt Mode
 
-When a GPIO is set as input, it can sometimes be used to generate interrupts. Interrupts are fired when the logical state of a input GPIO pin changes. Setting the interrupt mode will specify which signal events will trigger an interrupt. 
+When a GPIO is set as input, it can sometimes be used to generate interrupts. Interrupts are fired when the logical state of a input GPIO pin changes. Setting the interrupt mode will specify which signal events will trigger an interrupt.
 
 This property is called `interruptmode` in Leosac:
 
