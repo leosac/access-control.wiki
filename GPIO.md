@@ -62,7 +62,7 @@ This property is called `interruptmode` in Leosac:
 | `falling` | On falling edge |
 | `both` | On both rising/falling edge |
 
-**Note:** this feature is not available on all GPIO, only when they internally wired on the IRQ line of the processor.
+**Note:** this feature is not available on all GPIO, only when they internally wired on the IRQ line of the processor. Also, edge mode support is unavailable in kernels older than 2.6.33
 
 ### Example
 ```xml
