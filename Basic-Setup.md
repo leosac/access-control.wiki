@@ -32,5 +32,5 @@ Use this pin-out to properly connect your wiegand reader to the Raspberry
 To start, just execute this command and replace `/usr/local` if you specified another install directory.
 
 ```shell
-leosac -g /usr/local/share/leosac/cfg/basic/hw.xml -f installdir/share/leosac/cfg/basic/core.xml
+leosac -g /usr/local/share/leosac/cfg/basic/hw.xml -f /usr/local/share/leosac/cfg/basic/core.xml
 ```
