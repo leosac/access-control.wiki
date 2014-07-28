@@ -21,14 +21,16 @@ The provided configuration in `installdir/share/leosac/cfg/basic/` should be suf
 
 ## 3. Hardware setup
 
-![RaspberryPi pinout](https://github.com/islog/leosac/wiki/image/raspberry-pi-rev2-gpio-pinout.jpg)
+Use this pin-out to properly connect your wiegand reader to the Raspberry
 
-// TODO
+![RaspberryPi pin-out](https://github.com/islog/leosac/wiki/image/raspberry-pi-rev2-gpio-pinout.jpg)
+
+![Wiegand wiring](https://github.com/islog/leosac/wiki/image/wiegand.png)
 
 ## 4. Start Leosac
 
-To start, just execute this command and replace _installdir_ with the actual install directory (`/usr/local/` by default)
+To start, just execute this command and replace `/usr/local` if you specified another install directory.
 
 ```shell
-leosac -g installdir/share/leosac/cfg/basic/hw.xml -f installdir/share/leosac/cfg/basic/core.xml
+leosac -g /usr/local/share/leosac/cfg/basic/hw.xml -f installdir/share/leosac/cfg/basic/core.xml
 ```
