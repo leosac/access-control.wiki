@@ -3,7 +3,7 @@ This page will guide you through a basic setup of Leosac on a RaspberryPi rev2, 
 What you will need:
 * RaspberryPi board with Raspbian installed
 * [R10](http://www.hidglobal.com/products/readers/iclass/r10) RFID card reader
-* A breadboard with a few cables
+* A breadboard with a few cables and resistors
 
 This introduction will not explain how to install Raspbian on your RaspberryPi, but plenty of tutorials are available on the web for that.
 
