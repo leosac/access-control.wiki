@@ -34,9 +34,9 @@ Available platforms (case insensitive):
 * RaspberryPi
 * CubieBoard
 
-Example:  `cmake .. -DLEOSAC_PLATFORM=Cubieboard`
-
 **Note:** If your platform is not available in the list, this does NOT mean its not supported, just that there's no specific tweak available for it.
+
+Example:  `cmake .. -DLEOSAC_PLATFORM=Cubieboard`
 
 * `LEOSAC_GPROF`
 
