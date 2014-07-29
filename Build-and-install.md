@@ -45,7 +45,13 @@ Unset this flag if you don't want CMake to build Leosac modules.
 
 ## Install
 
-Pre-compiled packages are not available for now. You will have to follow instructions from the [Build from source](Build-and-install#build-from-source) section first.
+### Arch Linux
+
+Simply install the `leosac` package from [AUR](https://aur.archlinux.org/packages/?O=0&K=leosac) and you are set.
+
+### Other distros
+
+You will have to follow instructions from the [Build from source](Build-and-install#build-from-source) section first.
 
 You can change the install path specified in `-DCMAKE_INSTALL_PREFIX=/usr/local`, and then execute:
 ```shell
