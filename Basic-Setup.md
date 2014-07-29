@@ -30,7 +30,7 @@ Use [this pin-out](https://github.com/islog/leosac/wiki/image/raspberry-pi-rev2-
 The values on the resistors are not strictly fixed. As long as the ratio between the upper and lower resistor value is 1/2, the 5k resistor can be safely replaced with another in the range from 2k to 10k depending on what you have.
 If you only have 10k resistors, you could even put 2 in series to obtain 20k.
 
-Do not forget to plug the reader on a 12V current source. 5V is also suitable if you don't have choice but less recommended.
+Do not forget to plug the reader on a 12V current source. 5V is also suitable if you don't have another choice but is less recommended.
 
 ### Door relay
 
