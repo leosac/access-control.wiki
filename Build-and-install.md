@@ -36,6 +36,8 @@ Available platforms (case insensitive):
 
 Example:  `cmake .. -DLEOSAC_PLATFORM=Cubieboard`
 
+**Note:** If your platform is not available in the list, this does NOT mean its not supported, just that there's no specific tweak available for it.
+
 * `LEOSAC_GPROF`
 
 CMake will add [GNU Gprof](http://en.wikipedia.org/wiki/Gprof) compilation/linking flags. This flag is for debugging purpose only and should be coupled with `-DCMAKE_BUILD_TYPE=Debug`
