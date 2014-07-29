@@ -1,11 +1,9 @@
-This page will guide you through a basic setup of Leosac on a RaspberryPi rev2, connected with a R10 card reader from HID.
+This page will guide you through a basic setup of a Leosac generic board connected with a R10 card reader from HID.
 
 What you will need:
-* RaspberryPi board with Raspbian installed
+* A debian based board (Raspbian ...)
 * [R10](http://www.hidglobal.com/products/readers/iclass/r10) RFID card reader
 * A breadboard with a few cables and resistors
-
-This introduction will not explain how to install Raspbian on your RaspberryPi, but plenty of tutorials are available on the web for that.
 
 ## 1. Install Leosac
 
@@ -23,6 +21,11 @@ The provided configuration in `installdir/share/leosac/cfg/basic/` should be suf
 
 ### Wiegand reader
 
+#### RaspberryPi rev2
+
+This requires a RaspberryPi board with Raspbian installed.
+This introduction will not explain how to install Raspbian on your RaspberryPi, but plenty of tutorials are available on the web for that.
+
 ![Wiegand wiring](https://github.com/islog/leosac/wiki/image/wiegand.png)
 
 Use [this pin-out](https://github.com/islog/leosac/wiki/image/raspberry-pi-rev2-gpio-pinout.jpg) and the diagram above to wire the reader.
@@ -31,6 +34,8 @@ The values on the resistors are not strictly fixed. As long as the ratio between
 If you only have 10k resistors, you could even put 2 in series to obtain 20k.
 
 Do not forget to plug the reader on a 12V current source. 5V is also suitable if you don't have another choice but is less recommended.
+
+#### BBB
 
 ### Door relay
 
