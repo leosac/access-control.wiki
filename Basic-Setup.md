@@ -35,11 +35,9 @@ If you only have 10k resistors, you could even put 2 in series to obtain 20k.
 
 Do not forget to plug the reader on a 12V current source. 5V is also suitable if you don't have another choice but is less recommended.
 
-#### BBB
-
 ### Door relay
 
-// TODO
+![Relay wiring](https://github.com/islog/leosac/wiki/image/relay.png)
 
 ## 4. Start Leosac
 
