@@ -158,7 +158,7 @@ All devices may implement their own properties, which are set inside `<device>`.
     <gpio pin="7" direction="in" interruptmode="rising"/>
 </device>
 ```
-This device is named `sensor`, of type `button`, and defines the `<gpio>` property inside, basically to tell the system which pin it uses and how.
+This device is named `sensor`, of type `button`, and defines the `<gpio>` property inside, basically to tell the system which pin it uses and how ([More](https://github.com/islog/leosac/wiki/GPIO)).
 
 ## Platform configuration
 
