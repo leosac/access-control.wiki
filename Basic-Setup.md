@@ -53,3 +53,8 @@ To start, just execute this command:
 ```shell
 leosac -g hw.xml -f core.xml
 ```
+
+## 5. Test it !
+
+You can now place a badge in front of the reader and see if it is recognized and opens the door. You can manage authorized IDs via the `auth.conf` file, Leosac will make sure to reload this file every time it changes.
+
