@@ -39,6 +39,8 @@ Do not forget to plug the reader on a 12V current source. 5V is also suitable if
 
 ![Relay wiring](https://github.com/islog/leosac/wiki/image/relay.png)
 
+The relay is used to control the door. Here it is materialized by a lamp for the sake of simplicity, but feel free to replace it by the mechanism you want to use to open the door, like an electric strike. If you really don't have this hardware now, you could also just left the controlled circuit open (just wire the GPIO), and you'll hear the relay click when the door is activated.
+
 ## 4. Start Leosac
 
 To start, just execute this command and replace `/usr/local` if you specified another install directory.
