@@ -15,7 +15,12 @@ Then you can follow instructions on [this page](https://github.com/islog/leosac/
 
 ## 2. Configuration
 
-The provided configuration in `installdir/share/leosac/cfg/basic/` should be sufficient for this basic setup, but feel free to tinker with these files.
+Copy the example configuration in your working directory (don't forget to replace _installdir_)
+```shell
+cp -r installdir/share/leosac/cfg/basic .
+cd basic
+```
+The default configuration should be enough to get you up and running, but feel free to tinker a bit with these files. For more details take a look at the [configuration](https://github.com/islog/leosac/wiki/Configuration) section.
 
 ## 3. Wiring
 
@@ -43,8 +48,8 @@ The relay is used to control the door. Here it is materialized by a lamp for the
 
 ## 4. Start Leosac
 
-To start, just execute this command and replace `/usr/local` if you specified another install directory.
+To start, just execute this command:
 
 ```shell
-leosac -g /usr/local/share/leosac/cfg/basic/hw.xml -f /usr/local/share/leosac/cfg/basic/core.xml
+leosac -g hw.xml -f core.xml
 ```
