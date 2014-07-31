@@ -51,8 +51,10 @@ The relay is used to control the door. Here it is materialized by a lamp for the
 To start, just execute this command:
 
 ```shell
-leosac -g hw.xml -f core.xml
+sudo leosac -g hw.xml -f core.xml
 ```
+
+Leosac is run as root solely for gpio access and network configuration (if specified).
 
 ## 5. Test it !
 
