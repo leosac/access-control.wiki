@@ -41,4 +41,12 @@ The **access point** abstraction is be used to represent a RFID card reader, a m
 
 The global idea is that this module provides a **identification information** that then will be used to tell if the **access request** is authorized or not. 
 
-The default implementation of this module handle a wiegand RFID card reader. 
+The default implementation of this module handles a wiegand RFID card reader.
+
+## Authentication
+
+The **authentication** module handles requests from **access point** modules. Depending on the implementation, these requests can be sent through the network and processed by an external service, or compared against a user id database locally.
+
+**Note:** it's the only module that can only appear once in the configuration file.
+
+
