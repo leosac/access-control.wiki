@@ -9,7 +9,7 @@ Here's a list of the different modules:
 * Logger
 * Monitor
 
-Each one of these modules can be **modified** or even **reimplemented** to provide a new set of custom functionality. Multiple instance can be spawned by Leosac, each with its own configuration.
+Each one of these modules can be **modified** or even **re-implemented** to provide a new set of custom functionality. Multiple instance can be spawned by Leosac, each with its own configuration.
 
 These modules are implemented as Unix shared libraries, and are loaded at run-time.
 Ex: `libledmonitor.so` could be the file containing a led-based monitor module.
@@ -27,7 +27,7 @@ When you setup Leosac, a typical configuration should look like this:
 
 See [Core configuration basics](https://github.com/islog/leosac/wiki/Configuration#core-configuration-basics).
 
-## Door module
+## Door
 
 The **door** module is abstracting the door behavior (obviously).
 
@@ -49,4 +49,14 @@ The **authentication** module handles requests from **access point** modules. De
 
 **Note:** it's the only module that can only appear once in the configuration file.
 
+## Logger
 
+This optional module can be used to **filter** events coming from the core program. Everything Leosac does is sent to logger modules, that way its simple to implement custom **notification systems**, like automatic e-mail alerts for users that were blacklisted. The default implementation simply prints out what is happening on the system in real time.
+
+## Monitor
+
+// TODO
+
+# Module Protocol
+
+// TODO
