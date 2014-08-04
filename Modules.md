@@ -14,6 +14,19 @@ Each one of these modules can be **modified** or even **reimplemented** to provi
 These modules are implemented as Unix shared libraries, and are loaded at run-time.
 Ex: `libledmonitor.so` could be the file containing a led-based monitor module.
 
+When you setup Leosac, a typical configuration should look like this:
+```xml
+<module file="libwiegand.so">
+    <alias>reader</alias>
+    <properties>
+        <target>doorA</target>
+        <readerDevice>readerA</readerDevice>
+    </properties>
+</module>
+```
+
+See [Core configuration basics](https://github.com/islog/leosac/wiki/Configuration#core-configuration-basics).
+
 ## Door module
 
 The **door** module is abstracting the door behavior (obviously).
