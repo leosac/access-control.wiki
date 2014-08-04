@@ -9,7 +9,7 @@ Here's a list of the different modules:
 * Logger
 * Monitor
 
-Each one of these modules can be **modified** or even **replaced** to provide a new set of custom functionality. Multiple instance can be spawned by Leosac, each with its own configuration.
+Each one of these modules can be **modified** or even **reimplemented** to provide a new set of custom functionality. Multiple instance can be spawned by Leosac, each with its own configuration.
 
 These modules are implemented as Unix shared libraries, and are loaded at run-time.
 Ex: `libledmonitor.so` could be the file containing a led-based monitor module.
@@ -24,3 +24,8 @@ The important notion here is that this module represent something that is **rest
 
 ## Access Point
 
+The **access point** abstraction is be used to represent a RFID card reader, a mural keypad, an optical scanner or even a combination of the previous devices. Anything that can be used to ask access to open a door can be an access point.
+
+The global idea is that this module provides a **identification information** that then will be used to tell if the **access request** is authorized or not. 
+
+The default implementation of this module handle a wiegand RFID card reader. 
