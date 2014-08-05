@@ -16,6 +16,7 @@ Ex: `libledmonitor.so` could be the file containing a led-based monitor module.
 
 When you setup Leosac, a typical configuration should look like this:
 ```xml
+...
 <module file="libwiegand.so">
     <alias>reader</alias>
     <properties>
@@ -23,6 +24,7 @@ When you setup Leosac, a typical configuration should look like this:
         <readerDevice>readerA</readerDevice>
     </properties>
 </module>
+...
 ```
 
 See [Core configuration basics](https://github.com/islog/leosac/wiki/Configuration#core-configuration-basics).
@@ -55,7 +57,11 @@ This optional module can be used to **filter** events coming from the core progr
 
 ## Monitor
 
-// TODO
+The **monitor** module works a little bit like the **logger**. It can also filter events, but only by type. No further information is held, so when something is sent through the monitor, only a channel is specified. That way the system can tell "hey, something was sent to the authentication module" in a specific channel, or notify that a device is busy on another.
+
+The main goal of this "high-level" notification system is to implement visual feedback when building a Leosac setup. With a few LEDs and the appropriate logic, it is possible to let the user know if the network is up and running, trigger LED blinking when a authentication request is sent through the system, or any information that can be used to verify that Leosac is correctly set up.
+
+This advanced module is mainly reserved for **debugging** purposes, but the abstract nature of the implementation can be used to produce several behaviors and uses.
 
 # Module Protocol
 
