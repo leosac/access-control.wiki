@@ -66,7 +66,3 @@ Of course, other modules have to provide enough feedback and send events when ne
 This advanced module is mainly reserved for **debugging** purposes, but the abstract nature of the implementation can be used to produce several behaviors and uses.
 
 The default monitor uses a LED for each channel and triggers blinking when an event is sent.
-
-# Module Protocol
-
-// TODO
