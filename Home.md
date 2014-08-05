@@ -12,6 +12,6 @@ A Leosac setup is usually composed of an embedded Linux board running the softwa
 * Portable on virtually every Linux devices on the market
 * Open-source
 
-# Get started
+# Getting started
 
-If you are new to Leosac and want to build your first setup, please follow this [basic setup guide](https://github.com/islog/leosac/wiki/Basic-Setup).
+If you are new to Leosac and want to build your first setup, please follow this [basic setup guide](https://github.com/islog/leosac/wiki/Basic-Setup) to get you started.
