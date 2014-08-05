@@ -61,7 +61,11 @@ The **monitor** module works a little bit like the **logger**. It can also filte
 
 The main goal of this "high-level" notification system is to implement visual feedback when building a Leosac setup. With a few LEDs and the appropriate logic, it is possible to let the user know if the network is up and running, trigger LED blinking when a authentication request is sent through the system, or any information that can be used to verify that Leosac is correctly set up.
 
+Of course, other modules have to provide enough feedback and send events when needed, otherwise the monitor would not have anything to filter. 
+
 This advanced module is mainly reserved for **debugging** purposes, but the abstract nature of the implementation can be used to produce several behaviors and uses.
+
+The default monitor uses a LED for each channel and triggers blinking when an event is sent.
 
 # Module Protocol
 
