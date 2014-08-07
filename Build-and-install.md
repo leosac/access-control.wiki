@@ -16,10 +16,10 @@ cd leosac
 CMake takes care of the build process, here's a minimal procedure to compile Leosac:
 ```shell
 mkdir -p build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DLEOSAC_PLATFORM=None
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DLEOSAC_PLATFORM=Unknown
 make
 ```
-The `LEOSAC_PLATFORM` var is set to 'None' by default, you can safely ignore it for now, or see **Advanced CMake flags** section for more info.
+The `LEOSAC_PLATFORM` var is set to 'Unknown' by default, you can safely ignore it for now, or see **Advanced CMake flags** section for more info.
 
 ### Advanced CMake flags
 
@@ -30,7 +30,7 @@ These flags are mainly aimed for developers, and provide flexibility to the buil
 Leosac is mainly targeted for Linux ARM Boards, so you'll want to inform CMake if you're using a specific board. This is done by setting the `LEOSAC_PLATFORM` var with your platform's name when configuring CMake. If the platform is recognized, some features or optimisations may be enabled under-the-hood. Setting an invalid name will not break anything.
 
 Available platforms (case insensitive):
-* None (Default value)
+* Unknown (Default value)
 * RaspberryPi
 * CubieBoard
 
