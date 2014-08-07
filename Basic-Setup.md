@@ -9,8 +9,13 @@ What you will need:
 
 First, make sure you have installed all the dependencies:
 ```shell
-sudo apt-get install cmake libtclap-dev libboost-dev
+sudo apt-get install build-essential cmake libtclap-dev libboost-dev
 ```
+Also make sure g++ version is recent enough (4.8 or above).
+```shell
+g++ --version
+```
+
 Then you can follow instructions on [this page](https://github.com/islog/leosac/wiki/Build-and-install) for a standard install.
 
 ## 2. Configuration
@@ -59,4 +64,3 @@ Leosac is run as root solely for gpio access and network configuration (if speci
 ## 5. Test it !
 
 You can now place a badge in front of the reader and see if it is recognized and opens the door. You can manage authorized IDs via the `auth.conf` file, Leosac will make sure to reload this file every time it changes.
-
