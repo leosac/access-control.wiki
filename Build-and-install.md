@@ -7,6 +7,8 @@ You will need a working Linux environment and the following packages:
 * Boost 1.41 (and above)
 * TCLAP
 
+**Note:** All of these are only required for building.
+
 First clone the repo:
 ```shell
 git clone -b master https://github.com/islog/leosac.git
