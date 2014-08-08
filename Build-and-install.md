@@ -9,7 +9,7 @@ You will need a working Linux environment and the following packages:
 
 First clone the repo:
 ```shell
-git clone https://github.com/islog/leosac.git
+git clone -b master https://github.com/islog/leosac.git
 cd leosac
 ```
 
