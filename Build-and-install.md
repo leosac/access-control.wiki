@@ -36,6 +36,7 @@ Available platforms (case insensitive):
 * Unknown (Default value)
 * RaspberryPi
 * CubieBoard
+* BeagleBoneBlack
 
 **Note:** If your platform is not available in the list, this does NOT mean its not supported, just that there's no specific tweak available for it.
 
