@@ -15,6 +15,7 @@ Also make sure g++ version is recent enough (4.8 or above).
 ```shell
 g++ --version
 ```
+If not, that probably means you're still under wheezy or older. See this [tutorial](http://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/)
 
 Then you can follow instructions on [this page](https://github.com/islog/leosac/wiki/Build-and-install) for a standard install.
 
