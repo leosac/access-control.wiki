@@ -9,7 +9,7 @@ What you will need:
 
 First, make sure you have installed all the dependencies:
 ```shell
-sudo apt-get install build-essential cmake libtclap-dev libboost-dev
+sudo apt-get install build-essential cmake git libtclap-dev libboost-dev
 ```
 Also make sure g++ version is recent enough (4.8 or above).
 ```shell
