@@ -11,6 +11,7 @@ You will need a working Linux environment and the following packages:
 
 First clone the repo:
 ```shell
+sudo apt-get install git
 git clone -b master https://github.com/islog/leosac.git
 cd leosac
 ```
