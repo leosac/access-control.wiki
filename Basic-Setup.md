@@ -29,6 +29,7 @@ cd basic
 The default configuration should be enough to get you up and running, but feel free to tinker a bit with these files. For more details take a look at the [configuration](https://github.com/islog/leosac/wiki/Configuration) section.
 
 ## 3. Wiring
+If you don't care about electronic and are looking for something that looks like an end-product, see [[hardware releases]].
 
 ### Wiegand reader
 
