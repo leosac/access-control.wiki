@@ -1,5 +1,5 @@
 # Raspberry release
-TODO
+TODO - Packages not available yet.
 
 ## Package content
 * 1x [RaspberryPi rev2](http://www.raspberrypi.org)
