@@ -2,7 +2,9 @@
 
 This page describes how to set up a Raspberry with a Wiegand reader, step by step.
 
-## Informations
+# Informations
+
+### General infos
 
 * We use GPIO pins **14** and **15** for the Wiegand reader data transmission wires, respectfully for **Data0** and **Data1**.
 * We use GPIO pin **3** to light up the LED (meaning the door is open).
@@ -14,9 +16,13 @@ Here is the Raspberry Pi GPIO layout for informations:
 
 ### Voltage divider
 
-We want to go from +5V to +3.3V. We use R1 = 330 and R2 = 560. This gives Vout = 3.146. Close enough.
+A Wiegand reader will usually use +5V as its "high" voltage level. However, Raspberry Pi's pins are built to deal with 3.3V current. Therefore we need to reduce the voltage in order to not damage the pins.
 
-## Guide
+We want to go from +5V to about +3.3V: `Vin = +5` and we would like `Vout = +3.3`.
+
+We will use 2 resistors: `R1 = 330` and `R2 = 560`. This gives `Vout = 3.146`, which is acceptable.
+
+# Guide
 
 ### Step 1: Prepare the GPIOs.
 
@@ -34,6 +40,8 @@ Raspberry Pi with wires connected to GPIO.
 
 ### Step2: Prepare breadboard.
 
-Blabla2
+This is what the breadboard look like, with 4 resistors for voltage divider. The led will be lighted if an access control is successful.
+
+![Breadboard with resistor](https://github.com/islog/leosac/wiki/image/raspi_wiegand/img_2.jpg)
 
 
