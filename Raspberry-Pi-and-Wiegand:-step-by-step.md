@@ -44,4 +44,22 @@ This is what the breadboard look like, with 4 resistors for voltage divider. The
 
 ![Breadboard with resistor](https://github.com/islog/leosac/wiki/image/raspi_wiegand/img_2.jpg)
 
+### Step3: The wiegand reader.
 
+![Wiegand reader's wires](https://github.com/islog/leosac/wiki/image/raspi_wiegand/img_3.jpg)
+
+**Infos**:
+
+* The *blue*, *yellow* and *orange* wires are useless, as far as i know. 
+* The *red wire* is for powering the reader. (Based on your reader, it can range from 5V to 12V -- maybe more) 
+* The *green wire* is **Data0** (aka *data -*)
+* The *white wire* is **Data1** (aka *data +*)
+* *No color* wire is a **ground** that needs to be connected to the raspi's ground.
+
+The reader could be powered by the Raspi's 5V pin, but we use an external powering source.
+
+### Step 4: Plugin the raspi's wires into the board.
+
+we then plug the raspberry pi's wire (connected to the GPIOs) into the board. This will allow us to retrieve data from the reader as well as powering the led when we need to.
+
+![raspi's wires and board](https://github.com/islog/leosac/wiki/image/raspi_wiegand/img_4.jpg)
