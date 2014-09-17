@@ -33,6 +33,8 @@ If you don't care about electronic and are looking for something that looks like
 
 ### Wiegand reader
 
+*Note*: A Wiegand reader will usually use +5V as its "high" voltage level.
+
 #### RaspberryPi rev2
 
 This requires a RaspberryPi board with Raspbian installed.
