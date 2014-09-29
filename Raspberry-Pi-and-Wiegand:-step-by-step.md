@@ -35,7 +35,7 @@ Raspberry Pi with wires connected to GPIO.
 * The *black wire* is connected to the **ground** GPIO pin.
 * The *blue wire* goes to GPIO 3.
 * The *green wire* is connected to GPIO 14.
-* The *white wire* is connected to GPIO 13.
+* The *white wire* is connected to GPIO 15.
 
 
 ### Step 2: Prepare breadboard.
