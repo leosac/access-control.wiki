@@ -1,0 +1,34 @@
+<map id="test/automaton.cpp" name="test/automaton.cpp">
+<area shape="rect" id="node4" href="$dfautomaton_8hpp.html" title="DFAutomaton class declaration NOTE Node marked 0 is used as error node, don&#39;t register function calls..." alt="" coords="1491,80,1641,107"/>
+<area shape="rect" id="node7" href="$log_8hpp.html" title="Log class declaration. " alt="" coords="1429,155,1493,181"/>
+<area shape="rect" id="node10" href="$unixfs_8hpp.html" title="unix filesystem helper functions " alt="" coords="1361,453,1443,480"/>
+<area shape="rect" id="node24" href="$spdlog_8h.html" title="spdlog/spdlog.h" alt="" coords="1995,229,2108,256"/>
+<area shape="rect" id="node13" href="$fsexception_8hpp.html" title="Exception class for filesystem related errors. " alt="" coords="893,528,1068,555"/>
+<area shape="rect" id="node14" href="$leosacexception_8hpp.html" title="Exception class for LEOSAC Project related errors. " alt="" coords="695,603,837,629"/>
+<area shape="rect" id="node16" href="$configexception_8hpp.html" title="Exception class for Config related errors. " alt="" coords="697,685,835,711"/>
+<area shape="rect" id="node17" href="$coreexception_8hpp.html" title="Exception class for Core related errors. " alt="" coords="963,685,1091,711"/>
+<area shape="rect" id="node18" href="$deviceexception_8hpp.html" title="Exception class for Device related errors. " alt="" coords="1115,685,1257,711"/>
+<area shape="rect" id="node19" href="$dynlibexception_8hpp.html" title="Exception class for DynLib related errors. " alt="" coords="1281,685,1419,711"/>
+<area shape="rect" id="node20" href="$gpioexception_8hpp.html" title="Exception class for Gpio related errors. " alt="" coords="5,685,132,711"/>
+<area shape="rect" id="node21" href="$moduleexception_8hpp.html" title="Exception class for modules. " alt="" coords="156,685,301,711"/>
+<area shape="rect" id="node22" href="$scriptexception_8hpp.html" title="Exception class for Script related errors. " alt="" coords="325,685,460,711"/>
+<area shape="rect" id="node23" href="$signalexception_8hpp.html" title="Exception class for Signal related errors. " alt="" coords="484,685,621,711"/>
+<area shape="rect" id="node25" href="$logger_8h.html" title="logger.h" alt="" coords="2629,528,2697,555"/>
+<area shape="rect" id="node43" href="$spdlog__impl_8h.html" title="details/spdlog_impl.h" alt="" coords="1979,304,2123,331"/>
+<area shape="rect" id="node28" href="$base__sink_8h.html" title="sinks/base_sink.h" alt="" coords="2297,685,2424,711"/>
+<area shape="rect" id="node33" href="$common_8h.html" title="../common.h" alt="" coords="2827,916,2921,943"/>
+<area shape="rect" id="node37" href="$async__sink_8h.html" title="sinks/async_sink.h" alt="" coords="2221,603,2356,629"/>
+<area shape="rect" id="node41" href="$logger__impl_8h.html" title="./details/logger_impl.h" alt="" coords="2875,603,3025,629"/>
+<area shape="rect" id="node31" href="$sink_8h.html" title="./sink.h" alt="" coords="2372,767,2437,793"/>
+<area shape="rect" id="node32" href="$log__msg_8h.html" title="../details/log_msg.h" alt="" coords="2337,841,2473,868"/>
+<area shape="rect" id="node36" href="$formatter_8h.html" title="../formatter.h" alt="" coords="2461,767,2559,793"/>
+<area shape="rect" id="node39" href="$blocking__queue_8h.html" title="../details/blocking\l_queue.h" alt="" coords="2601,677,2725,719"/>
+<area shape="rect" id="node40" href="$null__mutex_8h.html" title="../details/null_mutex.h" alt="" coords="1697,685,1848,711"/>
+<area shape="rect" id="node42" href="$line__logger_8h.html" title="./line_logger.h" alt="" coords="2873,685,2976,711"/>
+<area shape="rect" id="node44" href="$registry_8h.html" title="registry.h" alt="" coords="2427,379,2503,405"/>
+<area shape="rect" id="node47" href="$file__sinks_8h.html" title="../sinks/file_sinks.h" alt="" coords="2011,603,2145,629"/>
+<area shape="rect" id="node49" href="$stdout__sinks_8h.html" title="../sinks/stdout_sinks.h" alt="" coords="1742,379,1897,405"/>
+<area shape="rect" id="node50" href="$syslog__sink_8h.html" title="../sinks/syslog_sink.h" alt="" coords="1921,379,2070,405"/>
+<area shape="rect" id="node46" href="$async__logger_8h.html" title="../async_logger.h" alt="" coords="2553,453,2675,480"/>
+<area shape="rect" id="node48" href="$file__helper_8h.html" title="../details/file_helper.h" alt="" coords="1873,685,2019,711"/>
+</map>

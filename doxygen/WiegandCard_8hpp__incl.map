@@ -1,0 +1,8 @@
+<map id="src/core/auth/WiegandCard.hpp" name="src/core/auth/WiegandCard.hpp">
+<area shape="rect" id="node2" href="$BaseAuthSource_8hpp.html" title="core/auth/BaseAuthSource.hpp" alt="" coords="85,80,288,107"/>
+<area shape="rect" id="node5" href="$IAuthenticationSource_8hpp.html" title="core/auth/Interfaces\l/IAuthenticationSource.hpp" alt="" coords="169,155,348,196"/>
+<area shape="rect" id="node6" href="$IUser_8hpp.html" title="IUser.hpp" alt="" coords="171,244,250,271"/>
+<area shape="rect" id="node9" href="$AuthTarget_8hpp.html" title="core/auth/AuthTarget.hpp" alt="" coords="281,393,450,420"/>
+<area shape="rect" id="node11" href="$IVisitable_8hpp.html" title="tools/IVisitable.hpp" alt="" coords="339,244,472,271"/>
+<area shape="rect" id="node7" href="$IAccessProfile_8hpp.html" title="IAccessProfile.hpp" alt="" coords="145,319,277,345"/>
+</map>

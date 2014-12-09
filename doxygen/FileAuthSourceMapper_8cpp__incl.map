@@ -1,0 +1,38 @@
+<map id="src/modules/auth/auth&#45;file/FileAuthSourceMapper.cpp" name="src/modules/auth/auth&#45;file/FileAuthSourceMapper.cpp">
+<area shape="rect" id="node2" href="$IAuthenticationSource_8hpp.html" title="core/auth/Interfaces\l/IAuthenticationSource.hpp" alt="" coords="430,348,609,389"/>
+<area shape="rect" id="node10" href="$FileAuthSourceMapper_8hpp.html" title="FileAuthSourceMapper.hpp" alt="" coords="603,95,782,121"/>
+<area shape="rect" id="node16" href="$WiegandCard_8hpp.html" title="core/auth/WiegandCard.hpp" alt="" coords="1123,177,1307,203"/>
+<area shape="rect" id="node20" href="$XmlPropertyTree_8hpp.html" title="tools/XmlPropertyTree.hpp" alt="" coords="3253,95,3431,121"/>
+<area shape="rect" id="node22" href="$log_8hpp.html" title="Log class declaration. " alt="" coords="1895,95,1991,121"/>
+<area shape="rect" id="node31" href="$configexception_8hpp.html" title="Exception class for Config related errors. " alt="" coords="3146,587,3285,613"/>
+<area shape="rect" id="node36" href="$moduleexception_8hpp.html" title="Exception class for modules. " alt="" coords="1872,587,2017,613"/>
+<area shape="rect" id="node50" href="$ProfileMerger_8hpp.html" title="core/auth/ProfileMerger.hpp" alt="" coords="5,266,188,293"/>
+<area shape="rect" id="node4" href="$IUser_8hpp.html" title="IUser.hpp" alt="" coords="689,437,768,464"/>
+<area shape="rect" id="node7" href="$AuthTarget_8hpp.html" title="core/auth/AuthTarget.hpp" alt="" coords="493,587,663,613"/>
+<area shape="rect" id="node9" href="$IVisitable_8hpp.html" title="tools/IVisitable.hpp" alt="" coords="481,437,614,464"/>
+<area shape="rect" id="node5" href="$IAccessProfile_8hpp.html" title="IAccessProfile.hpp" alt="" coords="163,512,295,539"/>
+<area shape="rect" id="node13" href="$SimpleAccessProfile_8hpp.html" title="core/auth/SimpleAccessProfile.hpp" alt="" coords="129,437,355,464"/>
+<area shape="rect" id="node15" href="$Group_8hpp.html" title="core/auth/Group.hpp" alt="" coords="777,355,917,382"/>
+<area shape="rect" id="node18" href="$IAuthSourceMapper_8hpp.html" title="core/auth/Interfaces\l/IAuthSourceMapper.hpp" alt="" coords="609,259,776,300"/>
+<area shape="rect" id="node17" href="$BaseAuthSource_8hpp.html" title="core/auth/BaseAuthSource.hpp" alt="" coords="878,266,1081,293"/>
+<area shape="rect" id="node19" href="$IVisitor_8hpp.html" title="tools/IVisitor.hpp" alt="" coords="633,355,753,382"/>
+<area shape="rect" id="node25" href="$unixfs_8hpp.html" title="unix filesystem helper functions " alt="" coords="1866,355,1949,382"/>
+<area shape="rect" id="node39" href="$spdlog_8h.html" title="spdlog/spdlog.h" alt="" coords="1567,177,1680,203"/>
+<area shape="rect" id="node28" href="$fsexception_8hpp.html" title="Exception class for filesystem related errors. " alt="" coords="2025,437,2200,464"/>
+<area shape="rect" id="node29" href="$leosacexception_8hpp.html" title="Exception class for LEOSAC Project related errors. " alt="" coords="2429,512,2570,539"/>
+<area shape="rect" id="node32" href="$coreexception_8hpp.html" title="Exception class for Core related errors. " alt="" coords="2357,587,2485,613"/>
+<area shape="rect" id="node33" href="$deviceexception_8hpp.html" title="Exception class for Device related errors. " alt="" coords="2509,587,2650,613"/>
+<area shape="rect" id="node34" href="$dynlibexception_8hpp.html" title="Exception class for DynLib related errors. " alt="" coords="2675,587,2812,613"/>
+<area shape="rect" id="node35" href="$gpioexception_8hpp.html" title="Exception class for Gpio related errors. " alt="" coords="2836,587,2963,613"/>
+<area shape="rect" id="node37" href="$scriptexception_8hpp.html" title="Exception class for Script related errors. " alt="" coords="2987,587,3121,613"/>
+<area shape="rect" id="node38" href="$signalexception_8hpp.html" title="Exception class for Signal related errors. " alt="" coords="2144,587,2281,613"/>
+<area shape="rect" id="node40" href="$logger_8h.html" title="logger.h" alt="" coords="1044,437,1112,464"/>
+<area shape="rect" id="node45" href="$spdlog__impl_8h.html" title="details/spdlog_impl.h" alt="" coords="1551,266,1695,293"/>
+<area shape="rect" id="node41" href="$base__sink_8h.html" title="sinks/base_sink.h" alt="" coords="1083,587,1209,613"/>
+<area shape="rect" id="node42" href="$common_8h.html" title="../common.h" alt="" coords="1075,661,1169,688"/>
+<area shape="rect" id="node43" href="$async__sink_8h.html" title="sinks/async_sink.h" alt="" coords="973,512,1108,539"/>
+<area shape="rect" id="node44" href="$logger__impl_8h.html" title="./details/logger_impl.h" alt="" coords="1183,512,1333,539"/>
+<area shape="rect" id="node46" href="$registry_8h.html" title="registry.h" alt="" coords="1576,355,1652,382"/>
+<area shape="rect" id="node47" href="$file__sinks_8h.html" title="../sinks/file_sinks.h" alt="" coords="1357,512,1492,539"/>
+<area shape="rect" id="node48" href="$stdout__sinks_8h.html" title="../sinks/stdout_sinks.h" alt="" coords="1997,355,2151,382"/>
+</map>

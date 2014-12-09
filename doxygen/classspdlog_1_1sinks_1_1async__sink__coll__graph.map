@@ -1,0 +1,6 @@
+<map id="spdlog::sinks::async_sink" name="spdlog::sinks::async_sink">
+<area shape="rect" id="node2" href="$classspdlog_1_1sinks_1_1base__sink.html" title="spdlog::sinks::base\l_sink\&lt; details::null\l_mutex \&gt;" alt="" coords="250,20,385,76"/>
+<area shape="rect" id="node3" href="$classspdlog_1_1sinks_1_1sink.html" title="spdlog::sinks::sink" alt="" coords="7,5,138,32"/>
+<area shape="rect" id="node4" href="$structspdlog_1_1details_1_1null__mutex.html" title="spdlog::details::null\l_mutex" alt="" coords="5,57,140,98"/>
+<area shape="rect" id="node5" href="$classspdlog_1_1details_1_1blocking__queue.html" title="spdlog::details::blocking\l_queue\&lt; std::unique_ptr\l\&lt; details::log_msg \&gt; \&gt;" alt="" coords="236,100,399,156"/>
+</map>

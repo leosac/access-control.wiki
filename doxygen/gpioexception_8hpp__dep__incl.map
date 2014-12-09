@@ -1,0 +1,51 @@
+<map id="src/exception/gpioexception.hpp" name="src/exception/gpioexception.hpp">
+<area shape="rect" id="node2" href="$leosacexception_8hpp.html" title="Exception class for LEOSAC Project related errors. " alt="" coords="2404,80,2627,107"/>
+<area shape="rect" id="node37" href="$PFDigitalModule_8cpp.html" title="src/modules/pifacedigital\l/PFDigitalModule.cpp" alt="" coords="6144,379,6311,420"/>
+<area shape="rect" id="node3" href="$configexception_8hpp.html" title="Exception class for Config related errors. " alt="" coords="347,155,567,181"/>
+<area shape="rect" id="node7" href="$coreexception_8hpp.html" title="Exception class for Core related errors. " alt="" coords="1939,155,2150,181"/>
+<area shape="rect" id="node8" href="$deviceexception_8hpp.html" title="Exception class for Device related errors. " alt="" coords="2637,155,2860,181"/>
+<area shape="rect" id="node9" href="$dynlibexception_8hpp.html" title="Exception class for DynLib related errors. " alt="" coords="2174,155,2393,181"/>
+<area shape="rect" id="node12" href="$fsexception_8hpp.html" title="Exception class for filesystem related errors. " alt="" coords="2417,155,2613,181"/>
+<area shape="rect" id="node46" href="$moduleexception_8hpp.html" title="Exception class for modules. " alt="" coords="515,304,742,331"/>
+<area shape="rect" id="node48" href="$scriptexception_8hpp.html" title="Exception class for Script related errors. " alt="" coords="4073,304,4291,331"/>
+<area shape="rect" id="node49" href="$signalexception_8hpp.html" title="Exception class for Signal related errors. " alt="" coords="2885,155,3103,181"/>
+<area shape="rect" id="node4" href="$kernel_8cpp.html" title="src/core/kernel.cpp" alt="" coords="379,386,513,413"/>
+<area shape="rect" id="node5" href="$FileAuthSourceMapper_8cpp.html" title="src/modules/auth/auth\l&#45;file/FileAuthSourceMapper.cpp" alt="" coords="5,379,209,420"/>
+<area shape="rect" id="node6" href="$XmlPropertyTree_8cpp.html" title="src/tools/XmlPropertyTree.cpp" alt="" coords="221,229,420,256"/>
+<area shape="rect" id="node10" href="$zmodule__manager_8cpp.html" title="src/core/zmodule_manager.cpp" alt="" coords="537,386,741,413"/>
+<area shape="rect" id="node11" href="$dynamiclibrary_8cpp.html" title="DynamicLibrary class. " alt="" coords="2055,229,2245,256"/>
+<area shape="rect" id="node13" href="$unixfs_8hpp.html" title="unix filesystem helper functions " alt="" coords="2774,229,2910,256"/>
+<area shape="rect" id="node43" href="$unixfilewatcher_8cpp.html" title="UnixFileWatcher class implementation. " alt="" coords="5567,386,5755,413"/>
+<area shape="rect" id="node14" href="$log_8hpp.html" title="Log class declaration. " alt="" coords="3068,304,3187,331"/>
+<area shape="rect" id="node44" href="$unixshellscript_8cpp.html" title="UnixShellScript class implementation. " alt="" coords="5935,386,6119,413"/>
+<area shape="rect" id="node45" href="$unixfs_8cpp.html" title="unix filesystem helper functions " alt="" coords="2774,304,2910,331"/>
+<area shape="rect" id="node15" href="$src_2core_2auth_2AuthSourceBuilder_8cpp.html" title="src/core/auth/AuthSource\lBuilder.cpp" alt="" coords="4434,379,4605,420"/>
+<area shape="rect" id="node16" href="$AuthTarget_8cpp.html" title="src/core/auth/AuthTarget.cpp" alt="" coords="4629,386,4820,413"/>
+<area shape="rect" id="node17" href="$SimpleAccessProfile_8cpp.html" title="src/core/auth/SimpleAccess\lProfile.cpp" alt="" coords="4845,379,5031,420"/>
+<area shape="rect" id="node18" href="$networkconfig_8cpp.html" title="NetworkConfig class implementation. " alt="" coords="5779,379,5911,420"/>
+<area shape="rect" id="node19" href="$ExceptionsTools_8cpp.html" title="src/exception/Exceptions\lTools.cpp" alt="" coords="5056,379,5225,420"/>
+<area shape="rect" id="node20" href="$main_8cpp.html" title="standard main " alt="" coords="5249,386,5347,413"/>
+<area shape="rect" id="node21" href="$AuthFileInstance_8cpp.html" title="src/modules/auth/auth\l&#45;file/AuthFileInstance.cpp" alt="" coords="5371,379,5542,420"/>
+<area shape="rect" id="node22" href="$AuthFileModule_8cpp.html" title="src/modules/auth/auth\l&#45;file/AuthFileModule.cpp" alt="" coords="766,379,929,420"/>
+<area shape="rect" id="node23" href="$auth_2auth-file_2init_8cpp.html" title="src/modules/auth/auth\l&#45;file/init.cpp" alt="" coords="953,379,1104,420"/>
+<area shape="rect" id="node24" href="$bench-toggle_8cpp.html" title="src/modules/bench&#45;toggle\l/bench&#45;toggle.cpp" alt="" coords="1129,379,1299,420"/>
+<area shape="rect" id="node25" href="$buzzer_2init_8cpp.html" title="src/modules/buzzer\l/init.cpp" alt="" coords="1323,379,1459,420"/>
+<area shape="rect" id="node26" href="$DoormanInstance_8cpp.html" title="src/modules/doorman\l/DoormanInstance.cpp" alt="" coords="1483,379,1638,420"/>
+<area shape="rect" id="node27" href="$DoormanModule_8cpp.html" title="src/modules/doorman\l/DoormanModule.cpp" alt="" coords="1662,379,1809,420"/>
+<area shape="rect" id="node28" href="$doorman_2init_8cpp.html" title="src/modules/doorman\l/init.cpp" alt="" coords="1833,379,1979,420"/>
+<area shape="rect" id="node29" href="$instrumentation_2init_8cpp.html" title="src/modules/instrumentation\l/init.cpp" alt="" coords="2003,379,2190,420"/>
+<area shape="rect" id="node30" href="$InstrumentationModule_8cpp.html" title="src/modules/instrumentation\l/InstrumentationModule.cpp" alt="" coords="2214,379,2401,420"/>
+<area shape="rect" id="node31" href="$led_2init_8cpp.html" title="src/modules/led/init.cpp" alt="" coords="2425,386,2585,413"/>
+<area shape="rect" id="node32" href="$LedImpl_8cpp.html" title="src/modules/led/LedImpl.cpp" alt="" coords="2609,386,2798,413"/>
+<area shape="rect" id="node33" href="$LEDModule_8cpp.html" title="src/modules/led/LEDModule.cpp" alt="" coords="2822,386,3033,413"/>
+<area shape="rect" id="node34" href="$monitor_2init_8cpp.html" title="src/modules/monitor\l/init.cpp" alt="" coords="3057,379,3197,420"/>
+<area shape="rect" id="node35" href="$MonitorModule_8cpp.html" title="src/modules/monitor\l/MonitorModule.cpp" alt="" coords="3221,379,3361,420"/>
+<area shape="rect" id="node36" href="$pifacedigital_2init_8cpp.html" title="src/modules/pifacedigital\l/init.cpp" alt="" coords="3385,379,3552,420"/>
+<area shape="rect" id="node38" href="$PFDigitalPin_8cpp.html" title="src/modules/pifacedigital\l/PFDigitalPin.cpp" alt="" coords="3576,379,3743,420"/>
+<area shape="rect" id="node39" href="$rpleth_2init_8cpp.html" title="src/modules/rpleth\l/init.cpp" alt="" coords="3767,379,3896,420"/>
+<area shape="rect" id="node40" href="$RplethModule_8cpp.html" title="src/modules/rpleth\l/RplethModule.cpp" alt="" coords="3919,379,4050,420"/>
+<area shape="rect" id="node41" href="$rplethprotocol_8cpp.html" title="Rpleth protocol implementation. " alt="" coords="4073,379,4203,420"/>
+<area shape="rect" id="node42" href="$stdin-controller_8cpp.html" title="src/modules/stdin&#45;controller\l/stdin&#45;controller.cpp" alt="" coords="4227,379,4409,420"/>
+<area shape="rect" id="node47" href="$AuthFile_8cpp.html" title="This file contains unit test suite related to the AuthFile module. " alt="" coords="233,386,355,413"/>
+<area shape="rect" id="node50" href="$signalhandler_8cpp.html" title="signal handler to provide a C++ interface for UNIX sigaction() " alt="" coords="3313,229,3491,256"/>
+</map>

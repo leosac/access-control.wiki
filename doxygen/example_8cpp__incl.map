@@ -1,0 +1,28 @@
+<map id="spdlog/example/example.cpp" name="spdlog/example/example.cpp">
+<area shape="rect" id="node3" href="$spdlog_8h.html" title="spdlog/spdlog.h" alt="" coords="335,80,449,107"/>
+<area shape="rect" id="node4" href="$logger_8h.html" title="logger.h" alt="" coords="1059,386,1127,413"/>
+<area shape="rect" id="node37" href="$spdlog__impl_8h.html" title="details/spdlog_impl.h" alt="" coords="320,155,464,181"/>
+<area shape="rect" id="node7" href="$base__sink_8h.html" title="sinks/base_sink.h" alt="" coords="726,550,853,577"/>
+<area shape="rect" id="node13" href="$common_8h.html" title="../common.h" alt="" coords="1571,871,1666,897"/>
+<area shape="rect" id="node30" href="$async__sink_8h.html" title="sinks/async_sink.h" alt="" coords="870,468,1005,495"/>
+<area shape="rect" id="node35" href="$logger__impl_8h.html" title="./details/logger_impl.h" alt="" coords="1521,550,1671,577"/>
+<area shape="rect" id="node11" href="$sink_8h.html" title="./sink.h" alt="" coords="787,714,853,741"/>
+<area shape="rect" id="node12" href="$log__msg_8h.html" title="../details/log_msg.h" alt="" coords="840,796,976,823"/>
+<area shape="rect" id="node24" href="$formatter_8h.html" title="../formatter.h" alt="" coords="610,632,707,659"/>
+<area shape="rect" id="node16" href="$fast__oss_8h.html" title="./fast_oss.h" alt="" coords="571,871,661,897"/>
+<area shape="rect" id="node19" href="$fast__istostr_8h.html" title="fast_istostr.h" alt="" coords="520,945,619,972"/>
+<area shape="rect" id="node20" href="$stack__buf_8h.html" title="stack_buf.h" alt="" coords="827,945,917,972"/>
+<area shape="rect" id="node25" href="$pattern__formatter__impl_8h.html" title="details/pattern_formatter\l_impl.h" alt="" coords="549,707,712,748"/>
+<area shape="rect" id="node27" href="$os_8h.html" title="./os.h" alt="" coords="314,796,369,823"/>
+<area shape="rect" id="node31" href="$blocking__queue_8h.html" title="../details/blocking\l_queue.h" alt="" coords="1166,543,1290,584"/>
+<area shape="rect" id="node34" href="$null__mutex_8h.html" title="../details/null_mutex.h" alt="" coords="347,550,498,577"/>
+<area shape="rect" id="node36" href="$line__logger_8h.html" title="./line_logger.h" alt="" coords="1567,714,1670,741"/>
+<area shape="rect" id="node38" href="$registry_8h.html" title="registry.h" alt="" coords="729,229,805,256"/>
+<area shape="rect" id="node42" href="$file__sinks_8h.html" title="../sinks/file_sinks.h" alt="" coords="247,468,382,495"/>
+<area shape="rect" id="node44" href="$stdout__sinks_8h.html" title="../sinks/stdout_sinks.h" alt="" coords="144,386,299,413"/>
+<area shape="rect" id="node46" href="$syslog__sink_8h.html" title="../sinks/syslog_sink.h" alt="" coords="373,229,523,256"/>
+<area shape="rect" id="node40" href="$async__logger_8h.html" title="../async_logger.h" alt="" coords="933,304,1056,331"/>
+<area shape="rect" id="node41" href="$async__logger__impl_8h.html" title="./details/async_logger\l_impl.h" alt="" coords="887,379,1036,420"/>
+<area shape="rect" id="node43" href="$file__helper_8h.html" title="../details/file_helper.h" alt="" coords="213,714,360,741"/>
+<area shape="rect" id="node45" href="$ostream__sink_8h.html" title="./ostream_sink.h" alt="" coords="478,468,597,495"/>
+</map>

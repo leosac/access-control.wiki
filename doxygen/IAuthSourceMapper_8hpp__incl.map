@@ -1,0 +1,9 @@
+<map id="src/core/auth/Interfaces/IAuthSourceMapper.hpp" name="src/core/auth/Interfaces/IAuthSourceMapper.hpp">
+<area shape="rect" id="node2" href="$IVisitor_8hpp.html" title="tools/IVisitor.hpp" alt="" coords="112,102,232,129"/>
+<area shape="rect" id="node3" href="$IAuthenticationSource_8hpp.html" title="core/auth/Interfaces\l/IAuthenticationSource.hpp" alt="" coords="256,95,435,136"/>
+<area shape="rect" id="node11" href="$Group_8hpp.html" title="core/auth/Group.hpp" alt="" coords="498,102,638,129"/>
+<area shape="rect" id="node5" href="$IUser_8hpp.html" title="IUser.hpp" alt="" coords="306,184,385,211"/>
+<area shape="rect" id="node8" href="$AuthTarget_8hpp.html" title="core/auth/AuthTarget.hpp" alt="" coords="401,333,570,360"/>
+<area shape="rect" id="node10" href="$IVisitable_8hpp.html" title="tools/IVisitable.hpp" alt="" coords="5,184,139,211"/>
+<area shape="rect" id="node6" href="$IAccessProfile_8hpp.html" title="IAccessProfile.hpp" alt="" coords="279,259,411,285"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Leosac::NetworkConfig" name="Leosac::NetworkConfig">
+<area shape="rect" id="node2" href="$classLeosac_1_1Kernel.html" title="Core of Leosac. " alt="" coords="160,95,269,121"/>
+<area shape="rect" id="node3" href="$classMessageBus.html" title="Implements a message bus (running in its own thread) that use 2 sockets. " alt="" coords="5,5,104,32"/>
+<area shape="rect" id="node4" href="$classzModuleManager.html" title="A second module manager that loads &quot;ZMQ aware&quot; module – modules that talks to the application throug..." alt="" coords="129,5,250,32"/>
+</map>

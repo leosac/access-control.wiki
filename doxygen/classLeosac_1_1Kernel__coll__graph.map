@@ -1,0 +1,4 @@
+<map id="Leosac::Kernel" name="Leosac::Kernel">
+<area shape="rect" id="node2" href="$classMessageBus.html" title="Implements a message bus (running in its own thread) that use 2 sockets. " alt="" coords="5,5,104,32"/>
+<area shape="rect" id="node3" href="$classzModuleManager.html" title="A second module manager that loads &quot;ZMQ aware&quot; module – modules that talks to the application throug..." alt="" coords="129,5,250,32"/>
+</map>

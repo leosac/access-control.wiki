@@ -1,0 +1,14 @@
+<map id="spdlog/include/spdlog/sinks/file_sinks.h" name="spdlog/include/spdlog/sinks/file_sinks.h">
+<area shape="rect" id="node3" href="$base__sink_8h.html" title="base_sink.h" alt="" coords="571,95,663,121"/>
+<area shape="rect" id="node11" href="$fast__oss_8h.html" title="./fast_oss.h" alt="" coords="328,408,419,435"/>
+<area shape="rect" id="node28" href="$null__mutex_8h.html" title="../details/null_mutex.h" alt="" coords="1258,95,1409,121"/>
+<area shape="rect" id="node29" href="$file__helper_8h.html" title="../details/file_helper.h" alt="" coords="1052,251,1199,278"/>
+<area shape="rect" id="node6" href="$sink_8h.html" title="./sink.h" alt="" coords="565,251,630,278"/>
+<area shape="rect" id="node7" href="$log__msg_8h.html" title="../details/log_msg.h" alt="" coords="444,333,580,360"/>
+<area shape="rect" id="node8" href="$common_8h.html" title="../common.h" alt="" coords="586,408,681,435"/>
+<area shape="rect" id="node21" href="$formatter_8h.html" title="../formatter.h" alt="" coords="747,169,845,196"/>
+<area shape="rect" id="node14" href="$fast__istostr_8h.html" title="fast_istostr.h" alt="" coords="460,483,559,509"/>
+<area shape="rect" id="node15" href="$stack__buf_8h.html" title="stack_buf.h" alt="" coords="65,483,156,509"/>
+<area shape="rect" id="node22" href="$pattern__formatter__impl_8h.html" title="details/pattern_formatter\l_impl.h" alt="" coords="756,244,919,285"/>
+<area shape="rect" id="node25" href="$os_8h.html" title="./os.h" alt="" coords="1085,333,1139,360"/>
+</map>

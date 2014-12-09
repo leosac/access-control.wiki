@@ -1,0 +1,5 @@
+<map id="spdlog::sinks::daily_file_sink&lt; Mutex &gt;" name="spdlog::sinks::daily_file_sink&lt; Mutex &gt;">
+<area shape="rect" id="node2" href="$classspdlog_1_1sinks_1_1base__sink.html" title="spdlog::sinks::base\l_sink\&lt; Mutex \&gt;" alt="" coords="62,95,197,136"/>
+<area shape="rect" id="node3" href="$classspdlog_1_1sinks_1_1sink.html" title="spdlog::sinks::sink" alt="" coords="5,5,136,32"/>
+<area shape="rect" id="node5" href="$classspdlog_1_1details_1_1file__helper.html" title="spdlog::details::file\l_helper" alt="" coords="221,95,352,136"/>
+</map>

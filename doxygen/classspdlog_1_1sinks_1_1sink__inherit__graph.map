@@ -1,0 +1,12 @@
+<map id="spdlog::sinks::sink" name="spdlog::sinks::sink">
+<area shape="rect" id="node2" href="$classspdlog_1_1sinks_1_1base__sink.html" title="spdlog::sinks::base\l_sink\&lt; details::null\l_mutex \&gt;" alt="" coords="184,20,319,76"/>
+<area shape="rect" id="node4" href="$classspdlog_1_1sinks_1_1base__sink.html" title="spdlog::sinks::base\l_sink\&lt; Mutex \&gt;" alt="" coords="184,158,319,199"/>
+<area shape="rect" id="node3" href="$classspdlog_1_1sinks_1_1async__sink.html" title="spdlog::sinks::async_sink" alt="" coords="367,5,540,32"/>
+<area shape="rect" id="node5" href="$classspdlog_1_1sinks_1_1daily__file__sink.html" title="spdlog::sinks::daily\l_file_sink\&lt; Mutex \&gt;" alt="" coords="385,57,522,98"/>
+<area shape="rect" id="node6" href="$classspdlog_1_1sinks_1_1null__sink.html" title="spdlog::sinks::null\l_sink\&lt; Mutex \&gt;" alt="" coords="390,122,517,163"/>
+<area shape="rect" id="node7" href="$classspdlog_1_1sinks_1_1ostream__sink.html" title="spdlog::sinks::ostream\l_sink\&lt; Mutex \&gt;" alt="" coords="376,187,531,229"/>
+<area shape="rect" id="node10" href="$classspdlog_1_1sinks_1_1rotating__file__sink.html" title="spdlog::sinks::rotating\l_file_sink\&lt; Mutex \&gt;" alt="" coords="378,253,529,294"/>
+<area shape="rect" id="node11" href="$classspdlog_1_1sinks_1_1simple__file__sink.html" title="spdlog::sinks::simple\l_file_sink\&lt; Mutex \&gt;" alt="" coords="381,318,526,359"/>
+<area shape="rect" id="node8" href="$classspdlog_1_1sinks_1_1stderr__sink.html" title="spdlog::sinks::stderr\l_sink\&lt; Mutex \&gt;" alt="" coords="589,155,729,197"/>
+<area shape="rect" id="node9" href="$classspdlog_1_1sinks_1_1stdout__sink.html" title="spdlog::sinks::stdout\l_sink\&lt; Mutex \&gt;" alt="" coords="588,221,731,262"/>
+</map>
