@@ -8,7 +8,7 @@ You will need a working Linux environment and the following packages:
 * TCLAP
 
 ```shell
-apt-get install g++-4.8 git cmake libboost-all-dev libtclap-dev
+sudo apt-get install g++-4.8 git cmake libboost-all-dev libtclap-dev
 ```
 
 **Note:** All of these are only required for building.
