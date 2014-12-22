@@ -7,6 +7,10 @@ You will need a working Linux environment and the following packages:
 * Boost 1.41 (and above)
 * TCLAP
 
+```shell
+apt-get install g++-4.8 git cmake libboost-all-dev libtclap-dev
+```
+
 **Note:** All of these are only required for building.
 
 First clone the repo:
