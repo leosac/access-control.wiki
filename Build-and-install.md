@@ -31,7 +31,7 @@ git submodule update
 CMake takes care of the build process, here's a minimal procedure to compile Leosac:
 ```shell
 mkdir -p build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DZMQPP_BUILD_STATIC=0 -DZEROMQ_LIB_DIR=`pwd`/libzmq/.libs/ -DZEROMQ_INCLUDE_DIR=`pwd`/libzmq/include -DZMQPP_LIBZMQ_CMAKE=1
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DZMQPP_BUILD_STATIC=0 -DZEROMQ_LIB_DIR=`pwd`/libzmq/.libs/ -DZEROMQ_INCLUDE_DIR=`pwd`/../libzmq/include -DZMQPP_LIBZMQ_CMAKE=1
 make
 ```
 The `LEOSAC_PLATFORM` var is set to 'Unknown' by default, you can safely ignore it for now, or see **Advanced CMake flags** section for more info.
