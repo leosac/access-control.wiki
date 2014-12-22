@@ -6,10 +6,14 @@ You will need a working Linux environment and the following packages:
 * CMake 2.8.8 (and above)
 * Boost 1.41 (and above)
 * TCLAP
+* GoogleTest is required if you plan to build the test suite.
 
 ```shell
 sudo apt-get install g++-4.8 git cmake libboost-all-dev libtclap-dev
 ```
+
+**Note:** There is no binary package for libgtest on Debian, you have to install `
+libgtest-dev` and build binary yourself.
 
 **Note:** All of these are only required for building.
 
