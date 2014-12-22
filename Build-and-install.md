@@ -18,6 +18,8 @@ First clone the repo:
 sudo apt-get install git
 git clone -b master https://github.com/islog/leosac.git
 cd leosac
+git submodule init
+git submodule update
 ```
 
 `libzmq` and `zmqpp` are bundled with the project (using git submodules). 
