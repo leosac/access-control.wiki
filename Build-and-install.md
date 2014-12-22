@@ -12,6 +12,8 @@ You will need a working Linux environment and the following packages:
 sudo apt-get install g++-4.8 git cmake libboost-all-dev libtclap-dev
 ```
 
+**Note:** Make sure `g++ --version` shows at least 4.8. You can use the `update-alternative` command on Debian to set the default version of `gcc`/`g++`. See [this blog post](http://lektiondestages.blogspot.fr/2013/05/installing-and-switching-gccg-versions.html).
+
 **Note:** There is no binary package for libgtest on Debian, you have to install `
 libgtest-dev` and build binary yourself.
 
