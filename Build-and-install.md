@@ -48,9 +48,9 @@ Unset this flag if you don't want CMake to build Leosac modules.
 
 ## Install
 
-### Arch Linux
+### Debian
 
-Simply install the `leosac` package from [AUR](https://aur.archlinux.org/packages/?O=0&K=leosac) and you are set.
+We are providing packages for Debian armhf (Raspbian). Those are available at https://github.com/islog/leosac/releases and are the recommended way to install Leosac if you don't plan on modifying it.
 
 ### Other distros
 
