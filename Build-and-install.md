@@ -1,3 +1,6 @@
+# This document is extremely outdated.
+
+
 ## Build from source
 
 You will need a working Linux environment and the following packages:
