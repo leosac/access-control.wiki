@@ -9,7 +9,7 @@ You will need a working Linux environment and the following packages:
 * GoogleTest is required if you plan to build the test suite.
 
 ```shell
-sudo apt-get install g++- git cmake libboost-all-dev libtclap-dev
+sudo apt-get install g++- git cmake libboost-all-dev libtclap-dev libodb-boost-dev
 ```
 
 **Note:** Make sure `g++ --version` shows at least 4.8. You can use the `update-alternative` command on Debian to set the default version of `gcc`/`g++`. See [this blog post](http://lektiondestages.blogspot.fr/2013/05/installing-and-switching-gccg-versions.html).
