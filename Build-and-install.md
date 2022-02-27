@@ -39,6 +39,12 @@ mkdir -p build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DZMQPP_BUILD_STATIC=0 -DZEROMQ_LIB_DIR=`pwd`/libzmq/.libs/ -DZEROMQ_INCLUDE_DIR=`pwd`/../libzmq/include -DZMQPP_LIBZMQ_CMAKE=1
 make
 ```
+If you have difficulties building libzmq, install it from debian repository instead.
+```shell
+apt install libzmq5 libzmq3-dev
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DZMQPP_BUILD_STATIC=0 -DZMQPP_LIBZMQ_CMAKE=0
+make
+```
 The `LEOSAC_PLATFORM` var is set to 'Unknown' by default, you can safely ignore it for now, or see **Advanced CMake flags** section for more info.
 
 * `LEOSAC_GPROF`
